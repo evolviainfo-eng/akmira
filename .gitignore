@@ -1,0 +1,5 @@
+# local preview only — Vercel must see a pure static site (a committed server file
+# makes it build the repo as a Node app and assets 404)
+fs-server.js
+.claude/
+.DS_Store
